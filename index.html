@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toca dos Bichos/Dermato Caes e Gatos</title>
+<meta name="description" content="Toca dos Bichos/Dermato Caes e Gatos — Veterinário — em Centro, Jaú — nota 4,9">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f6f8f5%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%2317332f%22%3ETB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f6f8f5; --fg:#17332f; --muted:#4f6660; --line:#d3dfd6; --sage:#6b8b7e; --deep:#0e2522; --display:'Newsreader', Georgia, serif; --body:'Manrope', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center}
+header .brand{font-family:var(--display);font-size:1.5rem;color:var(--deep)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.95rem}
+.hero{padding:80px 0;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:48px 0;gap:32px}}
+.eyebrow{display:inline-block;color:var(--sage);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px;font-weight:600}
+h1{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;margin:0 0 22px;color:var(--deep);font-weight:500}
+.name-long{font-size:clamp(1.8rem,4vw,2.8rem)}
+.intro{font-size:1.1rem;color:var(--muted);max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 26px;background:var(--deep);color:#fff;border-radius:0;text-decoration:none;font-weight:600;border:none;cursor:pointer;font-size:1rem;letter-spacing:.03em}
+.hero-photo,.hero-fallback{border-radius:0 0 64px 0;background:#d3dfd6;aspect-ratio:1/1;overflow:hidden}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:var(--sage)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--sage);font-size:.95rem}
+.proof strong{color:var(--deep);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;color:var(--deep);font-weight:500}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid var(--line)}
+.services li{padding:32px 24px;border-bottom:1px solid var(--line)}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px;color:var(--deep)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.steps li{padding:0}
+.steps li .num{display:block;font-family:var(--display);font-size:2.5rem;color:var(--sage);margin-bottom:6px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{padding:24px;border-left:3px solid var(--sage);background:rgba(255,255,255,.5)}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 12px;font-weight:400}
+.hours tr.is-today th{color:var(--sage);font-weight:700}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border:1px solid var(--line);border-radius:0;font-size:.85rem}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem;color:var(--deep);font-weight:500}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--deep);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:500}
+.cta .btn{background:var(--sage);color:#fff}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f6f8f5;
+  --g-ink: #17332f;
+  --g-muted: color-mix(in srgb, #17332f 50%, #f6f8f5);
+  --g-line: color-mix(in srgb, #17332f 12%, #f6f8f5);
+  --g-card: color-mix(in srgb, #f6f8f5 70%, #17332f 4%);
+  --sans: 'Newsreader', 'Manrope', system-ui, sans-serif;
+  --serif: 'Newsreader', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Toca dos Bichos/Dermato Caes e Gatos</div><nav><a href="#sobre">Sobre</a><a href="#especialidades">Especialidades</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Clinica · Centro, Jaú</span>
+    <h1 class="long">Toca dos Bichos/Dermato Caes e Gatos: atendimento cuidadoso, do planejamento ao pos-operatorio</h1>
+    <p class="intro">Em Centro, Jaú, avaliacao completa e plano por escrito.</p>
+    <a href="#contato" class="btn">Agendar consulta</a>
+    <p class="proof"><strong>4,9</strong> com 191 avaliacoes no Google</p>
+  </div>
+  <div><img class="hero-photo" src="assets/foto-1.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos" loading="eager" decoding="async"></div>
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Centro, Jaú, avaliacao completa e plano por escrito.</p></section>
+
+<section id="especialidades"><h2>Especialidades</h2><ul class="services"><li><strong>Avaliacao</strong><span>Exame clinico, exames e plano detalhado.</span></li><li><strong>Limpeza e prevencao</strong><span>Profilaxia profissional e orientacao.</span></li><li><strong>Estetica</strong><span>Clareamento e lentes em porcelana.</span></li><li><strong>Urgencia</strong><span>Encaixe para dor e situacoes urgentes.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Consulta</strong><div>Avaliacao e plano por escrito.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Procedimento</strong><div>Confortavel, com anestesia quando necessario.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Acompanhamento</strong><div>Retorno para revisao.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">PA</span><div><strong>PAULO ANTUNES RIBEIRO</strong><span class="when">um ano atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Dra Camila<br>Dr Gabriel<br>Excelentes profissionais!<br>Funcionários atenciosos e prestativos!<br>Loja completa com rações e acessórios!!!<br>Deus abençoe vocês!!!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">AF</span><div><strong>aline fernanda barban</strong><span class="when">10 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>A Dra Camila é uma excelente veterinária, acompanha meus gatos há anos, me socorre quando preciso, confio muito nela, uma profissional incrível!! Nota 10!!!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">EJ</span><div><strong>Elizangela De Jesus Silva</strong><span class="when">5 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Nossa melhor clínica veterinária meu pet sempre estará lá, preço justo atendimento nota 1000 Romeu já é cliente fiel..</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">BF</span><div><strong>Bruna Fernandes</strong><span class="when">Editado 3 anos atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Sou de Araraquara e estou levando o Aslan, para Dra. Camila dermatologista em Jaú, até o momento fomos bem atendidos, ela passa muita confiança no assunto e respondeu tudo com muita propriedade, e isso nos passa muita confiança em prosseguir o tratamento, com o nosso pequeno alérgico.<br>Flaviana, que cuida da recepção e da loja, é muito atenciosa e receptiva sempre!</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">LS</span><div><strong>Lúcia Sanchez</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Super recomendo<br>Atendimento top</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class="is-today "><th>Segunda <em>hoje</em></th><td>08:00–18:00</td></tr><tr class=" is-closed"><th>Terca</th><td>Fechado</td></tr><tr class=" "><th>Quarta</th><td>08:00–18:00</td></tr><tr class=" "><th>Quinta</th><td>08:00–18:00</td></tr><tr class=" "><th>Sexta</th><td>08:00–18:00</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" is-closed"><th>Domingo</th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Atende emergencia?</summary><p>Sim, com encaixe para dor e urgencia.</p></details><details class="faq-item"><summary>Aceita convenio?</summary><p>Consulte os convenios atendidos.</p></details><details class="faq-item"><summary>Primeira consulta cobra?</summary><p>Consulte a politica de atendimento.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 6 fotos</div>
+      <h2>Fotos publicas do Toca dos Bichos/Dermato Caes e Gatos no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 6 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Whpxn-wptHWZNT_s5CvoslVKu2ZnZH7mfdKcD56vqaNxE7dw2IC62KsIXgvIIG13Czh32Lyhh6C4NmaXJzg1B6D2l3Rel8auVt4kCsHtReuegGvsWT8RKVCtdwsZ6wMJodgP-23=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WilSbdvWjyIcUSWRS3S-Zi4PMTepUbft-sEjr6IC2nPUFRSTO2is-v8mmiH-xl4MJnInZYHlHYB2Z9D3zU0dILRj1t5vqWcW6He_BFBH98vx6sDtxx-BH3lpt1y1VmDd8uL78k0KvkG-qxF=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto de PAULO ANTUNES RIBEIRO no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de PAULO ANTUNES RIBEIRO no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WjzkcTiEt7C3BUPIZFtNxj-ogUcZShZU8BfT4T5VYCEN2cy3zlQbD6-KhrJVAUZ70rth-G_BWOJ9QMyWSod5wmXxaukyeMajo43DADi91S9lPPsJpL4Qfli-adX8fuaO-uWo0YyWFpt-F4=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto de PAULO ANTUNES RIBEIRO no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de PAULO ANTUNES RIBEIRO no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wjzo2BWInvp9fXynvtRfpng3jK38d2rLt1De4Pey8jJQ2r_55_Q8N7VISgHI_bbE-IfOSBPzdxGdMSiVVHCdrBgvdk7NkzxDLdtWZDo-SbHGDFAhoCpkHQ0sljJNGc1UmbkiWinJnhnFzAs=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto de PAULO ANTUNES RIBEIRO no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de PAULO ANTUNES RIBEIRO no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wix7FsaJg4Qyr9wkcpuHxlqwfoL3ylo7dGTfNCfyGZ0Hey8z7wD8W7P5BS4SJodPFpqRdpAneuIsFsBLgcBA3Em0SD3SqSUahCSV-wo8EjlMm16x5dtaK5JKOTtRc2my6K5OZSG=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-5.jpg" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto de Elizangela De Jesus Silva no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Elizangela De Jesus Silva no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocLy1mbt12uDavhLNNGqj87SOwoScjVYUKpPXWN9sLLSXe66kg=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-6.png" alt="Toca dos Bichos/Dermato Caes e Gatos — Foto de aline fernanda barban no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de aline fernanda barban no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. Humaitá, 1411, Centro, Jaú - São Paulo, 17201-320</p>
+        <p><strong>Plus Code:</strong> PC5P+J2 Centro, Jaú - SP</p>
+        <p><strong>Coordenadas:</strong> -22.2909683, -48.5649662</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-22.2909683,-48.5649662" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Toca+dos+Bichos%2FDermato+Caes+e+Gatos/@-22.2933,-48.55934,13z/data=!4m6!3m5!1s0x94b8a80234e5d7b5:0x19dbe222af9de58c!8m2!3d-22.2909683!4d-48.5649662!16s%2Fg%2F11c195xcm1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:14991266020">(14) 99126-6020</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5514991266020" target="_blank" rel="noopener">(14) 99126-6020</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Veterinário</li><li>Banho e tosa</li><li>Pet Shop</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–18:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">4,9</span><span class="stars">★★★★★</span></div>
+        <p>191 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:88%"></i></span><span style="text-align:right;color:var(--g-muted)">88%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:10%"></i></span><span style="text-align:right;color:var(--g-muted)">10%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:2%"></i></span><span style="text-align:right;color:var(--g-muted)">2%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Toca+dos+Bichos%2FDermato+Caes+e+Gatos/@-22.2933,-48.55934,13z/data=!4m6!3m5!1s0x94b8a80234e5d7b5:0x19dbe222af9de58c!8m2!3d-22.2909683!4d-48.5649662!16s%2Fg%2F11c195xcm1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJtdflNAKouJQRjOWdryLi2xk<br><strong>CID:</strong> 1863331509450958220<br><strong>Data ID:</strong> 0x94b8a80234e5d7b5:0x19dbe222af9de58c<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Toca dos Bichos/Dermato Caes e Gatos (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 14/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Agendar consulta</h2><a href="https://wa.me/5514991266020" class="btn">Agendar consulta</a></section>
+<footer><div>© 2026 Toca dos Bichos/Dermato Caes e Gatos — Centro, Jaú</div><div><a href="https://www.google.com/maps/place/Toca+dos+Bichos%2FDermato+Caes+e+Gatos/@-22.2933,-48.55934,13z/data=!4m6!3m5!1s0x94b8a80234e5d7b5:0x19dbe222af9de58c!8m2!3d-22.2909683!4d-48.5649662!16s%2Fg%2F11c195xcm1?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Toca dos Bichos/Dermato Caes e Gatos","telephone":"(14) 99126-6020","address":{"@type":"PostalAddress","streetAddress":"R. Humaitá, 1411","addressLocality":"Jaú","addressRegion":"São Paulo","postalCode":"17201-320","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.9,"reviewCount":191},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.jpg","assets/foto-5.jpg","assets/foto-6.png"],"geo":{"@type":"GeoCoordinates","latitude":-22.2909683,"longitude":-48.5649662},"sameAs":["https://www.google.com/maps/place/Toca+dos+Bichos%2FDermato+Caes+e+Gatos/@-22.2933,-48.55934,13z/data=!4m6!3m5!1s0x94b8a80234e5d7b5:0x19dbe222af9de58c!8m2!3d-22.2909683!4d-48.5649662!16s%2Fg%2F11c195xcm1?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"],"hasMap":"https://www.google.com/maps/place/Toca+dos+Bichos%2FDermato+Caes+e+Gatos/@-22.2933,-48.55934,13z/data=!4m6!3m5!1s0x94b8a80234e5d7b5:0x19dbe222af9de58c!8m2!3d-22.2909683!4d-48.5649662!16s%2Fg%2F11c195xcm1?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJtdflNAKouJQRjOWdryLi2xk / 1863331509450958220 / 0x94b8a80234e5d7b5:0x19dbe222af9de58c","knowsAbout":["Veterinário","Banho e tosa","Pet Shop"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"18:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"PAULO ANTUNES RIBEIRO"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Dra Camila\nDr Gabriel\nExcelentes profissionais!\nFuncionários atenciosos e prestativos!\nLoja completa com rações e acessórios!!!\nDeus abençoe vocês!!!","datePublished":"2025-11-15T21:43:16.430952Z"},{"@type":"Review","author":{"@type":"Person","name":"aline fernanda barban"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"A Dra Camila é uma excelente veterinária, acompanha meus gatos há anos, me socorre quando preciso, confio muito nela, uma profissional incrível!! Nota 10!!!","datePublished":"2026-02-07T22:58:24.018941Z"},{"@type":"Review","author":{"@type":"Person","name":"Elizangela De Jesus Silva"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Nossa melhor clínica veterinária meu pet sempre estará lá, preço justo atendimento nota 1000 Romeu já é cliente fiel..","datePublished":"2021-05-15T15:19:44.988813Z"},{"@type":"Review","author":{"@type":"Person","name":"Bruna Fernandes"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Sou de Araraquara e estou levando o Aslan, para Dra. Camila dermatologista em Jaú, até o momento fomos bem atendidos, ela passa muita confiança no assunto e respondeu tudo com muita propriedade, e isso nos passa muita confiança em prosseguir o tratamento, com o nosso pequeno alérgico.\nFlaviana, que cuida da recepção e da loja, é muito atenciosa e receptiva sempre!","datePublished":"2023-04-02T19:04:49.102755Z"},{"@type":"Review","author":{"@type":"Person","name":"Lúcia Sanchez"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Super recomendo\nAtendimento top","datePublished":"2026-07-08T13:26:06.351537Z"}]}</script>
+</body>
+</html>
